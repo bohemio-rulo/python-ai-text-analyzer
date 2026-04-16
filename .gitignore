@@ -1,0 +1,9 @@
+
+---
+
+# 🔹 🪜 PASO 7: .gitignore
+
+```bash
+venv/
+__pycache__/
+*.pyc
